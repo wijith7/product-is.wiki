@@ -1,5 +1,3 @@
-# Developers Guideline Documentation WSO2 - IAM
-
 * [How to find codes (Repository structure)](#how-to-find-codes)
 * [Best Practices in Coding](#best-practices-in-coding)
 * [How to configure WSO2 code style template](#how-to-configure-wso2-code-style-template)
